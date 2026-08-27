@@ -1,0 +1,21 @@
+lib_name: dvValidation
+metadatablocks:
+  citation:
+    author:
+      mandatory: True
+      function: citation.author.validate_author
+    grant_number:
+      mandatory: True
+      function: citation.grant.validate_grantInformation
+    keyword:
+      mandatory: True
+      function: citation.keyword.search_keyword
+    ds_description:
+      mandatory: True
+      function: citation.linkchecker.check_links
+    publication:
+      mandatory: True
+      function: citation.oa_checker.download_url_from_related_pub_doi
+    topic_classification:
+      mandatory: False
+      function: citation.topic_class.validate_topic
